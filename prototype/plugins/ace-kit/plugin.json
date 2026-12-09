@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ace-kit",
+  "version": "0.1.0-alpha.1",
+  "description": "Portable engineering workflows for task strategy, verification, recovery, and evidence-backed learning."
+}

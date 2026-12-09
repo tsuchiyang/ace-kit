@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.codex-memory/
+.ace-verification-*/
+phase1/freeze/
+phase1/evidence/
+evaluations/*-report.json
+.env
+.env.*
+phase1/ACE_PHASE1_RAW_RESULTS.json
+phase1/*-report.json
